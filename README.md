@@ -2,6 +2,8 @@
 
 A Go terminal user interface (TUI) application built with [Bubble Tea](https://github.com/charmbracelet/bubbletea) that displays your fish shell command history with a clean, organized interface and powerful search capabilities.
 
+![Search results in Bublsrc](screenshot.png)
+
 ## Features
 
 - **Fish History Display**: Shows the last 5 commands from your fish shell history
